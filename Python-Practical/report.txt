@@ -1,9 +1,0 @@
-SERVER LOG ANALYSIS REPORT
--------------------------
-Total Lines: 20
-Total Words: 108
-Total Characters: 847
-INFO: 11
-WARNING: 4
-ERROR: 5
-Top 5 Words: [('2026-12-18', 20), ('INFO', 11), ('ERROR', 5), ('Server', 4), ('WARNING', 4)]
